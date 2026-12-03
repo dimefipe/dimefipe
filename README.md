@@ -14,4 +14,4 @@ Desarrollador full stack y diseñador web en Temuco, Chile. Construyo productos 
 </tr>
 </table>
 
-[![Portafolio](https://img.shields.io/badge/Portafolio-voy.digital-DB00A0?style=for-the-badge)](https://voy.digital/portafolio) [![Fipe.cl](https://img.shields.io/badge/Marca-fipe.cl-17191E?style=for-the-badge)](https://fipe.cl)
+[![Desarrollo web](https://img.shields.io/badge/Desarrollo_web-voy.digital-DB00A0?style=for-the-badge)](https://voy.digital) [![Marca gráfica](https://img.shields.io/badge/Marca_gr%C3%A1fica-fipe.cl-17191E?style=for-the-badge)](https://fipe.cl)
