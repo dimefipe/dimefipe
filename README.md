@@ -4,7 +4,7 @@
 
 Desarrollador full stack y diseñador web en Temuco, Chile. Construyo productos digitales de punta a punta: marca, interfaz, backend y puesta en producción. Trabajo con agentes de IA para entregar más rápido sin perder calidad.
 
-- Diseño UI y backend de **milistadenovios.cl**, un SaaS con más de 40 mil usuarios
+- Diseño UI y desarrollo backend de SaaS en producción
 - Fundador de **[Voy Digital](https://voy.digital)** (desarrollo web) y **[Fipe.cl](https://fipe.cl)** (marca y diseño gráfico)
 - La mayoría de mis proyectos son privados porque son productos en producción; el gráfico de contribuciones muestra esa actividad
 
