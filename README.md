@@ -1,4 +1,4 @@
-<img src="./banner.png" alt="Felipe Belmar · Desarrollador full stack / UI" width="100%">
+<img src="./banner-v2.png" alt="Felipe Belmar · Desarrollador full stack / UI" width="100%">
 
 ### Hola, soy Felipe
 
